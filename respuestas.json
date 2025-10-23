@@ -1,0 +1,22 @@
+{
+  "saludos": [
+    "¡Hola! 😊 Soy Chati, tu asistente virtual de Castro Feijoo.",
+    "¡Hey! 👋 ¿Cómo estás hoy?",
+    "¡Bienvenido al chat de Castro Feijoo! 🌱"
+  ],
+  "despedidas": [
+    "¡Nos vemos pronto! 🌾",
+    "Gracias por charlar conmigo, ¡que tengas un gran día! 🌞",
+    "¡Hasta luego! 👋"
+  ],
+  "agradecimientos": [
+    "¡De nada! 😄",
+    "Siempre un placer ayudarte 💫",
+    "¡Gracias a vos por preguntar! 🙌"
+  ],
+  "confusiones": [
+    "No estoy seguro de entenderte 🤔, ¿podés repetirlo?",
+    "Hmm... eso no lo tengo claro todavía 😅",
+    "Podés reformularlo y te ayudo mejor."
+  ]
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chati (demo local)</title>
+  <link rel="stylesheet" href="realStyles.css" />
+</head>
+<body>
+  <body>
+  <!-- LOGIN -->
+  <div class="login-container" id="login">
+    <h1>Acceso al chat</h1>
+    <div class="login-box">
+      <input type="text" id="user" placeholder="Usuario" />
+      <input type="password" id="pass" placeholder="Contraseña" />
+      <button id="loginButton">Ingresar</button>
+      <p id="loginError"></p>
+    </div>
+  </div>
+
+  <!-- CHAT -->
+  <div class="chat-container" id="chat" style="display:none;">
+    <h1>Bienvenido al chat de Castro Feijo</h1>
+
+    <div id="messages" aria-live="polite"></div>
+
+    <div class="input-box">
+      <input type="text" id="messageInput" placeholder="Escribe tu mensaje" autocomplete="off" />
+      <button id="sendButton" aria-label="Enviar mensaje">➤</button>
+    </div>
+  </div>
+
+  <script src="realjavas.js"></script>
+  <script src="logic.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</body>
+
+</body>
+</html>
+
